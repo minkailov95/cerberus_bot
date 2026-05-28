@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+api_keys.json
+state.json
+settings.json
+.env
+*.backup*
+.DS_Store
